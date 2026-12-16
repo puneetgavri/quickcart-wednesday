@@ -2,7 +2,7 @@ name: CD
 
 on:
   push:
-    branches: [main]
+    branches: [main,day1/02-first-workflow]
   workflow_dispatch:
 
 permissions:
